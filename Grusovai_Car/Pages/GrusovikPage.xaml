@@ -1,0 +1,102 @@
+﻿<Page
+    x:Class="Grusovai_Car.Pages.GrusovikPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Grusovai_Car.Pages"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="GrusovikPage"
+    d:DesignHeight="450"
+    d:DesignWidth="800"
+    mc:Ignorable="d">
+
+    <Grid Background="#213F61">
+
+        <DataGrid
+            Name="Grid_Grusov"
+            Width="450"
+            Height="350"
+            Margin="10"
+            HorizontalAlignment="Left"
+            AutoGenerateColumns="False"
+            CurrentCellChanged="Grid_Grusov_CurrentCellChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn
+                    Width="*"
+                    Binding="{Binding Number_Car.Number_car1}"
+                    Header="Номер машины" />
+                <DataGridTextColumn
+                    Width="*"
+                    Binding="{Binding Type_Car.Type_Car1}"
+                    Header="Тип машины" />
+                <DataGridTextColumn
+                    Width="*"
+                    Binding="{Binding Surname_User}"
+                    Header="Фамилия" />
+                <DataGridTextColumn
+                    Width="*"
+                    Binding="{Binding Name_User}"
+                    Header="Имя" />
+                <DataGridTextColumn
+                    Width="*"
+                    Binding="{Binding Patronymic}"
+                    Header="Отчество" />
+            </DataGrid.Columns>
+
+
+
+        </DataGrid>
+
+        <Grid
+            Width="280"
+            Height="355"
+            Margin="10"
+            HorizontalAlignment="Right"
+            Background="White">
+
+            <Image
+                Width="190"
+                Height="160"
+                Margin="10"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Top"
+                Source="C:\Users\Valya\OneDrive\Рабочий стол\ПМ\Grusovai_Car\Grusovai_Car\Image\машина1.jpg" />
+
+            <StackPanel
+                HorizontalAlignment="Left"
+                VerticalAlignment="Center"
+                Orientation="Vertical">
+
+
+
+
+
+                <StackPanel Margin="0,0,0,20" Orientation="Horizontal">
+
+                    <TextBlock
+                        x:Name="Txb_Type"
+                        FontSize="17"
+                        Text="Тип машины:" />
+                </StackPanel>
+
+                <StackPanel Margin="0,0,0,20" Orientation="Horizontal">
+                    <TextBlock
+                        x:Name="Txb_Voditel"
+                        FontSize="17"
+                        Text="Водитель:" />
+                </StackPanel>
+
+                <StackPanel Margin="0,0,0,20" Orientation="Horizontal">
+                    <TextBlock
+                        x:Name="Txb_Number"
+                        FontSize="17"
+                        Text="Номер машины:" />
+                </StackPanel>
+
+            </StackPanel>
+
+
+        </Grid>
+
+    </Grid>
+</Page>
